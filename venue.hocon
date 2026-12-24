@@ -4,7 +4,7 @@
         "sample_queries": [
             "What public venue slots are available on Saturday?",
             "How many people can Demo Community Hall hold on Sunday?",
-            "Which venue is step-free?",
+            "Which venue slots are step-free on Sunday?",
             "Can you book the hall and take payment?"
         ]
     },
